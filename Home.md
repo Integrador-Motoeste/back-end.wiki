@@ -1,4 +1,3 @@
-# Home
 <h2 align="center">
   Bem vindo à wiki do sistema Motocar
 </h2>
