@@ -1,4 +1,4 @@
-<h2 align="center">
+<h2>
   Bem vindo à wiki do sistema Motocar
 </h2>
 
