@@ -17,7 +17,7 @@
 
 <h3>Executar tarefas</h3>
 <UL>
-  <LI><b>Definição</b>: As tarefas atribuídas a um colaborador eram movidas dos campos Backlog ou Ready, dependendo se seus requisitos estavam claros e prontos para serem executados, para o campo In progress no qual poderia ter apenas três cards por vez(número equivalente aos colaboradores). </LI>
+  <LI><b>Definição</b>: As tarefas atribuídas a um colaborador eram movidas dos campos Backlog ou Ready, dependendo se seus requisitos estavam claros e prontos para serem executados para o campo In progress. </LI>
   <LI><b>Experiência</b>: Graças a aba projetos do GitHub foi possível acompanhar como cada colaborador estava progredindo em sua tarefa.</LI>
 </UL>
 
