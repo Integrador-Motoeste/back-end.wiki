@@ -11,3 +11,5 @@ export const api = axios.create({
     baseURL: BASE_URL
 });
 ```
+
+<h1>Padrão Observer</h1>
