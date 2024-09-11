@@ -1,0 +1,2 @@
+<h1>Arquitetura Baseada em Objetos</h1>
+<p>O estilo arquitetônico baseado em objetos se demonstra eficiente neste projeto, pois ela estabelece uma conexão entre os componentes por meio de uma chamada de procedimento. Desta forma, seria possível trocar informações entre diferentes serviços, de forma flexível e independente por meio da utilização de endpoints.</p>
