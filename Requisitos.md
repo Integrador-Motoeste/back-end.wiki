@@ -1,3 +1,4 @@
+<h1>Documento de Requisitos</h1>
 <p>Estimativas de tempo: 1, 2, 3, 5, 8 e 13</p>
 <p>Prioridades: baixa, média e alta</p>
 
@@ -109,5 +110,114 @@
   </tbody>
 </table>
 
+***
+
+<table>
+  <thead>
+    <tr>
+      <th>Título: Ver histórico de transações</th>
+      <th>Prioridade: Média</th>
+      <th>Estimativa: 5 (Escala fibonacci)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><b>História de Usuário</b>: Como usuário comum, quero ser capaz de visualizar minhas transações no sistema com suas informações relevantes.
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Critério de Aceitação</b>: Ao clicar no perfil, vou na aba de transações e lá aparecerá a lista de todas as minhas transações com informações importantes, como data e o valor, com a possibilidade de filtrá-las.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+<table>
+  <thead>
+    <tr>
+      <th>Título: Ver histórico de corridas</th>
+      <th>Prioridade: Média</th>
+      <th>Estimativa: 5 (Escala fibonacci)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><b>História de Usuário</b>: Como usuário comum e piloto, quero ser capaz de visualizar minhas corridas realizadas assim como suas informações relevantes.
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Critério de Aceitação</b>: Ao clicar no perfil, vou na aba de corridas e lá aparecerá a lista de todas as minhas corridas com informações importantes, como data e o piloto, com a possibilidade de filtrá-las.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+<table>
+  <thead>
+    <tr>
+      <th>Título: Procurar Corrida</th>
+      <th>Prioridade: Alta</th>
+      <th>Estimativa: 13 (Escala fibonacci)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><b>História de Usuário</b>: Como um usuário piloto, quero ser capaz de entrar em uma fila para encontrar corridas, quando uma é encontrada, posso aceitar ou não, assim como ver dados básicos do solicitante.
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Critério de Aceitação</b>: Na tela inicial, clico em um botão para entrar na fila e inicia um contador de tempo, quando uma é encontrada, aparece um popup com as opções de aceitar ou recusar, junto com as informações principais do solicitante, valor e distância.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+<table>
+  <thead>
+    <tr>
+      <th>Título: Cancelar Corrida</th>
+      <th>Prioridade: Alta</th>
+      <th>Estimativa: 8 (Escala fibonacci)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><b>História de Usuário</b>: Como um usuário piloto e comum, quero ser capaz de cancelar uma corrida que ainda não foi iniciada.
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Critério de Aceitação</b>: Na tela inicial, clico nas opções da minha corrida atual e depois seleciono a opção de cancelar, aparece um popup de confirmação que ao confirmar, a corrida é cancelada.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+***
+
+<table>
+  <thead>
+    <tr>
+      <th>Título: Exibir Rota</th>
+      <th>Prioridade: Média</th>
+      <th>Estimativa: 13 (Escala fibonacci)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><b>História de Usuário</b>: Como um usuário piloto, ao aceitar a corrida, quero ser capaz de visualizar a rota até o solicitante da corrida.
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3"><b>Critério de Aceitação</b>: Ao aceitar uma corrida, na tela inicial, automaticamente a rota para o solicitante é estabelecida, ao fazer o trajeto, a rota é atualizada constantemente.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 
