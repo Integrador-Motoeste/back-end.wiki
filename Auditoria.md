@@ -175,8 +175,6 @@ history = HistoricalRecords(verbose_name=_("Registro de Auditoria"))
 </table>
 
 ***
-<h2>Explicação</h2>
-<p>O <i>django simple history</i> cria uma tabela(HistoricalCorrida) com cada atributo da tabela de referência e adiciona novos para salvar informações relevantes da mudança. Desta forma, sempre que um objeto da tabela for alterado, uma nova instância da tabela de histórico é criada, salvando os dados do objeto no momento da alteração e também os dados da operação.</p>
 
 <h3>Novos atributos</h3>
 <UL>
@@ -186,3 +184,6 @@ history = HistoricalRecords(verbose_name=_("Registro de Auditoria"))
   <LI>history_date: Salva o dia e a hora da alteração;</LI>
   <LI>id_history_user: salva o usuário que fez a alteração.</LI>
 </UL>
+
+<h2>Explicação</h2>
+<p>O <i>django simple history</i> cria uma tabela(HistoricalCorrida) com cada atributo da tabela de referência e adiciona novos para salvar informações relevantes da mudança. Desta forma, sempre que um objeto da tabela for alterado, uma nova instância da tabela de histórico é criada, salvando os dados do objeto no momento da alteração e também os dados da operação.</p>
