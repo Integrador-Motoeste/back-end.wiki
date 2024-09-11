@@ -7,4 +7,4 @@
 </p>
 
 <h2> Sobre </h2>
-<p> A Motocar tem como objetivo facilitar a prestação de serviços de transporte por meio de mototáxis e oferecer um ambiente de fácil acesso, onde usuários poderão solicitar corridas sem a necessidade de comunicação direta com os mototaxistas </p>
+<p> A Motocar tem como objetivo facilitar a prestação de serviços de transporte por meio de mototáxis e oferecer um ambiente de fácil acesso, onde usuários poderão solicitar corridas sem a necessidade de comunicação direta com os mototaxistas. Esse serviço ocorre recebendo os pontos de partida e destino, usando-os para realizar o cálculo do valor a ser pago com base na distância entre os pontos. Com isto, ele será capaz de cancelar, atualizar e apagar tais corridas, assim como realizar seus pagamentos. </p>
