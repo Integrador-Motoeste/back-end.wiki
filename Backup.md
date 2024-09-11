@@ -58,3 +58,7 @@ ação será realizada;</LI>
 <LI>Desmarcar a opção “Iniciar a tarefa somente se o computador estiver ligado na
 rede elétrica".
 </OL>
+
+<h2>Comando para realizar o backup</h2>
+<p>psql -U usuario -d banco"<"caminho/arquivo.sql</p>
+<p><i>observação: o uso de "" no código acima foi apenar para manter o sinal de menor, quando executar retirar as ""</i></p>
