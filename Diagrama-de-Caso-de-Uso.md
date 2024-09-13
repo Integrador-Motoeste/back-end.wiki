@@ -29,7 +29,7 @@
 <h3>Piloto</h3>
 <ul>
 <li><b>Aceita Corridas</b>: O piloto aceita as corridas que foram solicitadas pelos passageiros;</li>
-<li><b>Executa Corridas</b>: É executado após o pilo aceitar a corrida do passageiro. Este caso de uso inclui a necessidade de <i>Login</i> e <i>Calcula dados relevantes</i> para fornecer informações essenciais para a execução da corrida;</li>
+<li><b>Executa Corridas</b>: É executado após o piloto aceitar a corrida do passageiro. Este caso de uso inclui a necessidade de <i>Login</i> e <i>Calcula dados relevantes</i> para fornecer informações essenciais para a execução da corrida;</li>
 <li><b>Faz Saque</b>: O piloto pode sacar os ganhos de suas corridas;</li>
 <li><b>Lista Corridas</b>: O Piloto pode visualizar uma lista com seu histórico de corridas.</li>
 </ul>
