@@ -4,4 +4,6 @@
 </p>
 
 <h2>Visão Funcional</h2>
-![Visão Funcional](https://github.com/user-attachments/assets/781d9169-efb0-4db7-a2c0-5c23ad4eb661)
+<p>
+  <img src="https://github.com/user-attachments/assets/781d9169-efb0-4db7-a2c0-5c23ad4eb661" alt="visao-funcional" width="800"/>
+</p>
