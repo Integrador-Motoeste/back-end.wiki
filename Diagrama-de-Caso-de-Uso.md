@@ -21,8 +21,8 @@
 <h3>Passageiro</h3>
 <ul>
 <li><b>Solicita Corridas</b>: O passageiro usa essa funcionalidade para pedir uma corrida, esse caso de uso inclui a interação com <i>Fornece Rotas</i> e <i>Calcula dados relevantes</i>, fornecidos pelo Google Maps. Além disso, também é necessário que o usuário tenha feito <i>Login</i>;</li>
-<li><b>Lista Corridas</b>: O passageiro pode visualizar uma lista de corridas disponíveis;</li>
 <li><b>Paga Corridas</b>: Quando o passageiro paga pela corrida, este caso de uso inclui o serviço <i>Processa Pagamento</i> fornecido pelo Asaas;</li>
+<li><b>Lista Corridas</b>: O passageiro pode visualizar uma lista com seu histórico de corridas;</li>
 <li><b>Torna-se Piloto</b>: Um passageiro pode decidir se tornar piloto no sistema, migrando de perfil após adicionar os documentos necessários;</li>
 </ul>
 
@@ -30,5 +30,6 @@
 <ul>
 <li><b>Aceita Corridas</b>: O piloto aceita as corridas que foram solicitadas pelos passageiros;</li>
 <li><b>Executa Corridas</b>: É executado após o pilo aceitar a corrida do passageiro. Este caso de uso inclui a necessidade de <i>Login</i> e <i>Calcula dados relevantes</i> para fornecer informações essenciais para a execução da corrida;</li>
-<li><b>Faz Saque</b>: O piloto pode sacar os ganhos de suas corridas.</li>
+<li><b>Faz Saque</b>: O piloto pode sacar os ganhos de suas corridas;</li>
+<li><b>Lista Corridas</b>: O Piloto pode visualizar uma lista com seu histórico de corridas.</li>
 </ul>
