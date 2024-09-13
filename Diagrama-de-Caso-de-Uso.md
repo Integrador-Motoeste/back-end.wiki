@@ -15,7 +15,7 @@
 <h2>Casos de Uso</h2>
 <h3>Login</h3>
 <ul>
-<li> O login é um caso de uso necessário para que os usuários possam realizar ações dentro do sistema da Motocar. Ele pode ser feito utilizando o serviço externo do Google Maps ou pelo próprio sistema da Motocar</li>
+<li> O login é um caso de uso necessário para que os usuários possam realizar ações dentro do sistema da Motocar. Ele pode ser feito utilizando o serviço externo do Google Maps ou pelo próprio sistema da Motocar.</li>
 </ul>
 
 <h3>Passageiro</h3>
