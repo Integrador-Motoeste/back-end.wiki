@@ -1,1 +1,1 @@
-Os guias para a execuções dos ambientes podem ser encontrados no readme.md de cada repositório (frontend e backend)
+Os guias para a execuções dos ambientes podem ser encontrados no readme.md de cada repositório ([frontend](https://github.com/Integrador-Motoeste/Front-end) e [backend](https://github.com/Integrador-Motoeste/back-end))
