@@ -1,1 +1,1 @@
-<p>Em construção</p>
+Os guias para a execuções dos ambientes podem ser encontrados no readme.md de cada repositório (frontend e backend)
