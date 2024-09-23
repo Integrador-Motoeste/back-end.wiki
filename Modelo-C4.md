@@ -10,5 +10,5 @@
 
 <h1>Componentes</h1>
 <p>
-  <img src="https://github.com/user-attachments/assets/26bb35cb-32c9-4f3d-bf33-9d89c0f95e65" alt="c4-componentes" width="1200"/>
+  <img src="https://github.com/user-attachments/assets/2605c0b4-f462-41f2-bd35-b147eed5ed7d" alt="c4-componentes" width="1200"/>
 </p>
