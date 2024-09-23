@@ -5,5 +5,5 @@
 
 <h2>Visão Funcional</h2>
 <p>
-  <img src="https://github.com/user-attachments/assets/781d9169-efb0-4db7-a2c0-5c23ad4eb661" alt="visao-funcional" width="800"/>
+  <img src="https://github.com/user-attachments/assets/14bb5eac-f218-4853-bdbc-92ab8e379bb9" alt="visao-funcional" width="800"/>
 </p>
